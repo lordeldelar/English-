@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مراجعة الإنجليزية | الثانوية العامة 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Cairo:wght@400;600;700;800&family=Share+Tech+Mono&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --bg:#020b18;
+  --bg2:#050f20;
+  --neon-green:#00ff9f;
+  --neon-cyan:#00e5ff;
+  --neon-pink:#ff00aa;
+  --neon-yellow:#ffe500;
+  --neon-purple:#c800ff;
+  --glass:rgba(0,229,255,0.04);
+  --glass-border:rgba(0,229,255,0.18);
+  --glass-hover:rgba(0,255,159,0.07);
+  --text:#c8f0ff;
+  --text-muted:#5a8fa8;
+  --card-bg:rgba(5,20,40,0.85);
+}
+html{scroll-behavior:smooth;}
+
+/* ══════════════ SCROLLBAR ══════════════ */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:#020b18;}
+::-webkit-scrollbar-thumb{background:var(--neon-cyan);border-radius:3px;}
+
+/* ══════════════ BODY / BG ══════════════ */
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Cairo',sans-serif;
+  overflow-x:hidden;
+  font-size:16px;
+  line-height:1.8;
+}
+
+/* Grid overlay */
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(0,229,255,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,229,255,0.03) 1px,transparent 1px);
+  background-size:50px 50px;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* ══════════════ HEADER ══════════════ */
+.site-header{
+  position:relative;
+  text-align:center;
+  padding:60px 20px 40px;
+  z-index:2;
+  border-bottom:1px solid var(--glass-border);
+  background:linear-gradient(180deg,rgba(0,229,255,0.05) 0%,transparent 100%);
+}
+.header-badge{
+  display:inline-block;
+  font-family:'Share Tech Mono',monospace;
+  font-size:12px;
+  letter-spacing:4px;
+  color:var(--neon-green);
+  border:1px solid var(--neon-green);
+  padding:5px 20px;
+  border-radius:2px;
+  margin-bottom:20px;
+  text-shadow:0 0 10px var(--neon-green);
+  box-shadow:0 0 10px rgba(0,255,159,0.2),inset 0 0 10px rgba(0,255,159,0.05);
+}
+.site-title{
+  font-family:'Orbitron',monospace;
+  font-size:clamp(28px,6vw,64px);
+  font-weight:900;
+  line-height:1.1;
+  letter-spacing:3px;
+  background:linear-gradient(135deg,var(--neon-cyan) 0%,var(--neon-green) 50%,var(--neon-cyan) 100%);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:textShine 3s linear infinite;
+  text-shadow:none;
+  margin-bottom:10px;
+}
+@keyframes textShine{0%{background-position:0%}100%{background-position:200%}}
+
+.site-sub{
+  font-family:'Cairo',sans-serif;
+  font-size:clamp(14px,2.5vw,20px);
+  color:var(--text-muted);
+  letter-spacing:2px;
+}
+
+/* Decorative line */
+.neon-line{
+  height:2px;
+  background:linear-gradient(90deg,transparent,var(--neon-cyan),var(--neon-green),var(--neon-cyan),transparent);
+  margin:20px auto;
+  max-width:600px;
+  border-radius:2px;
+  box-shadow:0 0 12px var(--neon-cyan);
+  animation:linePulse 2s ease-in-out infinite alternate;
+}
+@keyframes linePulse{from{opacity:0.5;box-shadow:0 0 6px var(--neon-cyan);}to{opacity:1;box-shadow:0 0 18px var(--neon-cyan),0 0 30px var(--neon-green);}}
+
+/* ══════════════ TOP NAV ══════════════ */
+.top-nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(2,11,24,0.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--glass-border);
+  padding:12px 20px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px;
+  justify-content:space-between;
+}
+.search-box{display:flex;gap:8px;flex:1;max-width:440px;}
+#searchInput{
+  flex:1;background:var(--glass);border:1px solid var(--glass-border);
+  border-radius:4px;padding:9px 16px;color:var(--text);
+  font-family:'Cairo',sans-serif;font-size:14px;
+  transition:.2s;
+}
+#searchInput:focus{outline:none;border-color:var(--neon-cyan);box-shadow:0 0 10px rgba(0,229,255,0.3);}
+#searchInput::placeholder{color:var(--text-muted);}
+.btn-neon{
+  background:transparent;border:1px solid var(--neon-cyan);color:var(--neon-cyan);
+  padding:9px 20px;border-radius:4px;cursor:pointer;font-family:'Cairo',sans-serif;
+  font-size:14px;font-weight:700;transition:.2s;
+  text-shadow:0 0 8px var(--neon-cyan);
+  box-shadow:0 0 8px rgba(0,229,255,0.2);
+}
+.btn-neon:hover{background:rgba(0,229,255,0.1);box-shadow:0 0 18px rgba(0,229,255,0.5);}
+.progress-bar-wrap{width:100%;height:3px;background:rgba(0,229,255,0.1);}
+.progress-bar{height:3px;background:linear-gradient(90deg,var(--neon-cyan),var(--neon-green));width:0%;transition:width .1s;box-shadow:0 0 8px var(--neon-cyan);}
+
+/* ══════════════ TOC ══════════════ */
+.toc-section{
+  max-width:1100px;margin:40px auto;padding:0 20px;position:relative;z-index:2;
+}
+.section-label{
+  font-family:'Orbitron',monospace;
+  font-size:11px;letter-spacing:6px;color:var(--neon-green);
+  text-transform:uppercase;margin-bottom:16px;
+  text-shadow:0 0 10px var(--neon-green);
+}
+.toc-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:12px;
+}
+.toc-card{
+  background:var(--glass);
+  border:1px solid var(--glass-border);
+  border-radius:8px;
+  padding:14px 18px;
+  text-decoration:none;
+  color:var(--text);
+  font-size:14px;font-weight:600;
+  display:flex;align-items:center;gap:10px;
+  transition:all .3s;
+  backdrop-filter:blur(8px);
+  position:relative;overflow:hidden;
+}
+.toc-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,transparent 60%,rgba(0,229,255,0.06) 100%);
+  opacity:0;transition:.3s;
+}
+.toc-card:hover::before{opacity:1;}
+.toc-card:hover{
+  border-color:var(--neon-cyan);
+  color:var(--neon-cyan);
+  transform:translateY(-3px);
+  box-shadow:0 8px 24px rgba(0,229,255,0.2),0 0 0 1px rgba(0,229,255,0.1);
+}
+.toc-num{
+  font-family:'Orbitron',monospace;
+  font-size:10px;color:var(--neon-green);
+  min-width:28px;
+  text-shadow:0 0 8px var(--neon-green);
+}
+
+/* ══════════════ MAIN CONTAINER ══════════════ */
+.main{max-width:1100px;margin:0 auto;padding:0 20px 80px;position:relative;z-index:2;}
+
+/* ══════════════ UNIT SECTION ══════════════ */
+.unit-section{
+  margin:60px 0;
+  padding:40px 36px;
+  background:var(--card-bg);
+  border:1px solid var(--glass-border);
+  border-radius:16px;
+  backdrop-filter:blur(12px);
+  position:relative;
+  overflow:hidden;
+  scroll-margin-top:80px;
+}
+.unit-section::before{
+  content:'';
+  position:absolute;top:0;right:0;
+  width:300px;height:300px;
+  background:radial-gradient(circle,rgba(0,229,255,0.06) 0%,transparent 70%);
+  pointer-events:none;
+}
+.unit-section::after{
+  content:'';
+  position:absolute;bottom:0;left:0;
+  width:200px;height:200px;
+  background:radial-gradient(circle,rgba(0,255,159,0.05) 0%,transparent 70%);
+  pointer-events:none;
+}
+
+.unit-header{
+  display:flex;align-items:center;gap:16px;
+  margin-bottom:32px;
+  padding-bottom:20px;
+  border-bottom:1px solid var(--glass-border);
+}
+.unit-icon{
+  width:60px;height:60px;
+  border:2px solid var(--neon-cyan);
+  border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;
+  box-shadow:0 0 16px rgba(0,229,255,0.3),inset 0 0 12px rgba(0,229,255,0.06);
+  flex-shrink:0;
+  background:rgba(0,229,255,0.04);
+  transition:.3s;
+}
+.unit-icon:hover{transform:rotate(10deg) scale(1.1);box-shadow:0 0 28px rgba(0,229,255,0.5);}
+.unit-title-wrap{}
+.unit-tag{
+  font-family:'Share Tech Mono',monospace;
+  font-size:11px;letter-spacing:3px;
+  color:var(--neon-green);
+  text-shadow:0 0 8px var(--neon-green);
+  display:block;margin-bottom:4px;
+}
+.unit-title{
+  font-family:'Orbitron',monospace;
+  font-size:clamp(16px,3vw,26px);
+  font-weight:700;
+  color:var(--neon-cyan);
+  text-shadow:0 0 12px rgba(0,229,255,0.5);
+  line-height:1.2;
+}
+
+/* ══════════════ SUB-HEADINGS ══════════════ */
+.subsection-title{
+  font-family:'Orbitron',monospace;
+  font-size:clamp(13px,2.5vw,17px);
+  color:var(--neon-green);
+  margin:30px 0 16px;
+  display:flex;align-items:center;gap:10px;
+  text-shadow:0 0 8px var(--neon-green);
+  letter-spacing:1px;
+}
+.subsection-title::after{
+  content:'';flex:1;height:1px;
+  background:linear-gradient(90deg,var(--neon-green),transparent);
+  opacity:.4;
+}
+
+/* ══════════════ VOCAB CARDS ══════════════ */
+.vocab-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:12px;
+  margin:16px 0;
+}
+.vocab-card{
+  background:rgba(0,229,255,0.04);
+  border:1px solid rgba(0,229,255,0.15);
+  border-radius:10px;
+  padding:14px 16px;
+  cursor:pointer;
+  position:relative;
+  transition:all .3s;
+  overflow:hidden;
+}
+.vocab-card::before{
+  content:'';
+  position:absolute;top:0;right:0;bottom:0;left:0;
+  background:linear-gradient(135deg,rgba(0,255,159,0.06),rgba(0,229,255,0.06));
+  opacity:0;transition:.3s;
+}
+.vocab-card:hover::before{opacity:1;}
+.vocab-card:hover{
+  border-color:var(--neon-green);
+  transform:translateY(-4px);
+  box-shadow:0 8px 24px rgba(0,255,159,0.15),0 0 0 1px rgba(0,255,159,0.1);
+}
+.vocab-word{
+  font-family:'Share Tech Mono',monospace;
+  font-size:15px;
+  color:var(--neon-cyan);
+  font-weight:700;
+  display:block;
+  margin-bottom:4px;
+  text-shadow:0 0 8px rgba(0,229,255,0.5);
+}
+.vocab-meaning{
+  font-size:13px;
+  color:var(--text-muted);
+  transition:.3s;
+}
+/* Tooltip hover reveal */
+.vocab-card:hover .vocab-meaning{color:var(--neon-green);text-shadow:0 0 6px rgba(0,255,159,0.4);}
+.vocab-example{
+  font-size:12px;
+  color:rgba(0,229,255,0.5);
+  font-style:italic;
+  margin-top:6px;
+  display:none;
+  transition:.3s;
+}
+.vocab-card:hover .vocab-example{display:block;}
+
+/* ══════════════ ACCORDION GRAMMAR ══════════════ */
+.accordion{margin:16px 0;}
+.acc-item{
+  border:1px solid var(--glass-border);
+  border-radius:10px;
+  margin-bottom:8px;
+  overflow:hidden;
+  transition:.3s;
+}
+.acc-item:has(.acc-body.open){
+  border-color:var(--neon-cyan);
+  box-shadow:0 0 14px rgba(0,229,255,0.15);
+}
+.acc-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 20px;
+  cursor:pointer;
+  background:rgba(0,229,255,0.03);
+  transition:.3s;
+  user-select:none;
+}
+.acc-header:hover{background:rgba(0,229,255,0.07);}
+.acc-label{
+  font-family:'Orbitron',monospace;
+  font-size:13px;
+  color:var(--neon-cyan);
+  letter-spacing:1px;
+}
+.acc-icon{
+  color:var(--neon-cyan);
+  font-size:18px;
+  font-family:'Share Tech Mono',monospace;
+  transition:transform .3s;
+  text-shadow:0 0 8px var(--neon-cyan);
+}
+.acc-icon.open{transform:rotate(45deg);}
+.acc-body{
+  max-height:0;overflow:hidden;
+  transition:max-height .4s ease,padding .3s;
+  padding:0 20px;
+}
+.acc-body.open{max-height:1000px;padding:16px 20px;}
+
+/* ══════════════ GRAMMAR RULE BOX ══════════════ */
+.rule-box{
+  background:rgba(0,255,159,0.04);
+  border-right:4px solid var(--neon-green);
+  border-radius:0 10px 10px 0;
+  padding:14px 18px;
+  margin:12px 0;
+  position:relative;
+}
+.rule-box code{
+  font-family:'Share Tech Mono',monospace;
+  color:var(--neon-yellow);
+  font-size:14px;
+  text-shadow:0 0 6px rgba(255,229,0,0.4);
+  background:rgba(255,229,0,0.07);
+  padding:2px 8px;
+  border-radius:3px;
+  display:inline-block;
+  margin:3px 2px;
+}
+.rule-label{
+  font-family:'Orbitron',monospace;
+  font-size:11px;
+  color:var(--neon-green);
+  letter-spacing:3px;
+  display:block;
+  margin-bottom:8px;
+  text-shadow:0 0 8px var(--neon-green);
+}
+
+/* Copy button */
+.copy-wrap{position:relative;display:inline-block;}
+.copy-btn{
+  position:absolute;left:-36px;top:50%;transform:translateY(-50%);
+  background:transparent;border:1px solid rgba(0,229,255,0.3);
+  border-radius:4px;width:28px;height:28px;cursor:pointer;
+  color:var(--neon-cyan);font-size:12px;
+  display:flex;align-items:center;justify-content:center;
+  transition:.2s;opacity:0;
+}
+.rule-box:hover .copy-btn{opacity:1;}
+.copy-btn:hover{background:rgba(0,229,255,0.15);box-shadow:0 0 8px rgba(0,229,255,0.3);}
+.copy-btn.copied{color:var(--neon-green);border-color:var(--neon-green);}
+
+/* Standalone copy row */
+.grammar-row{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(0,229,255,0.04);
+  border:1px solid rgba(0,229,255,0.12);
+  border-radius:8px;
+  padding:10px 16px;
+  margin:8px 0;
+}
+.grammar-row-text{
+  flex:1;
+  font-family:'Share Tech Mono',monospace;
+  font-size:14px;
+  color:var(--neon-yellow);
+  text-shadow:0 0 6px rgba(255,229,0,0.3);
+}
+.inline-copy{
+  background:transparent;border:1px solid rgba(0,229,255,0.25);
+  border-radius:4px;padding:4px 10px;cursor:pointer;
+  color:var(--text-muted);font-size:11px;
+  font-family:'Share Tech Mono',monospace;
+  transition:.2s;flex-shrink:0;
+}
+.inline-copy:hover{border-color:var(--neon-cyan);color:var(--neon-cyan);}
+.inline-copy.copied{border-color:var(--neon-green);color:var(--neon-green);}
+
+/* ══════════════ TOOLTIP ══════════════ */
+[data-tip]{position:relative;cursor:help;border-bottom:1px dashed rgba(0,229,255,0.4);}
+[data-tip]:hover::after{
+  content:attr(data-tip);
+  position:absolute;bottom:calc(100% + 8px);right:50%;transform:translateX(50%);
+  background:rgba(2,11,24,0.97);
+  border:1px solid var(--neon-cyan);
+  color:var(--neon-cyan);
+  font-size:12px;font-family:'Cairo',sans-serif;
+  padding:6px 14px;border-radius:6px;
+  white-space:nowrap;z-index:99;
+  box-shadow:0 0 14px rgba(0,229,255,0.3);
+  pointer-events:none;
+}
+
+/* ══════════════ PULLQUOTE ══════════════ */
+.pullquote{
+  border-right:3px solid var(--neon-cyan);
+  padding:14px 22px;
+  margin:20px 0;
+  background:rgba(0,229,255,0.04);
+  border-radius:0 10px 10px 0;
+  font-size:15px;
+  color:var(--text);
+  box-shadow:inset 4px 0 20px rgba(0,229,255,0.04);
+}
+
+/* ══════════════ QUIZ ══════════════ */
+.quiz-box{
+  margin:36px 0 0;
+  border:1px solid rgba(0,255,159,0.2);
+  border-radius:12px;
+  padding:28px;
+  background:rgba(0,255,159,0.02);
+  backdrop-filter:blur(8px);
+}
+.quiz-title{
+  font-family:'Orbitron',monospace;
+  font-size:14px;color:var(--neon-green);
+  letter-spacing:2px;margin-bottom:20px;
+  text-shadow:0 0 10px var(--neon-green);
+}
+.quiz-q{font-size:15px;font-weight:700;margin:18px 0 10px;color:var(--text);}
+.quiz-opts label{
+  display:flex;align-items:center;gap:12px;
+  padding:10px 16px;border-radius:8px;
+  border:1px solid rgba(0,229,255,0.1);
+  margin-bottom:7px;cursor:pointer;
+  transition:.2s;font-size:14px;
+  background:rgba(0,229,255,0.02);
+}
+.quiz-opts label:hover{background:rgba(0,229,255,0.07);border-color:var(--neon-cyan);color:var(--neon-cyan);}
+.quiz-opts input[type=radio]{accent-color:var(--neon-cyan);}
+.btn-check{
+  margin-top:18px;
+  background:transparent;
+  border:1px solid var(--neon-green);
+  color:var(--neon-green);
+  padding:10px 28px;border-radius:6px;
+  font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;
+  cursor:pointer;transition:.2s;
+  text-shadow:0 0 8px var(--neon-green);
+  box-shadow:0 0 10px rgba(0,255,159,0.15);
+}
+.btn-check:hover{background:rgba(0,255,159,0.1);box-shadow:0 0 20px rgba(0,255,159,0.3);}
+.quiz-feedback{margin-top:14px;font-weight:700;font-size:15px;color:var(--neon-cyan);}
+
+/* ══════════════ FOOTER ══════════════ */
+.site-footer{
+  border-top:1px solid var(--glass-border);
+  padding:40px 20px;
+  text-align:center;
+  background:rgba(0,229,255,0.02);
+  position:relative;z-index:2;
+}
+.footer-title{
+  font-family:'Orbitron',monospace;
+  font-size:clamp(18px,4vw,32px);
+  font-weight:900;
+  background:linear-gradient(135deg,var(--neon-cyan),var(--neon-green));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:8px;
+}
+.footer-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px;}
+.footer-link{
+  color:var(--text-muted);text-decoration:none;
+  font-size:13px;font-family:'Share Tech Mono',monospace;
+  border:1px solid rgba(0,229,255,0.15);
+  padding:8px 20px;border-radius:4px;
+  transition:.2s;
+}
+.footer-link:hover{color:var(--neon-cyan);border-color:var(--neon-cyan);box-shadow:0 0 12px rgba(0,229,255,0.2);}
+
+/* ══════════════ RESPONSIVE ══════════════ */
+@media(max-width:640px){
+  .unit-section{padding:24px 16px;}
+  .vocab-grid{grid-template-columns:1fr 1fr;}
+  .unit-title{font-size:15px;}
+}
+
+/* ══════════════ ANIMATIONS ══════════════ */
+@keyframes fadeSlideIn{
+  from{opacity:0;transform:translateY(30px);}
+  to{opacity:1;transform:translateY(0);}
+}
+.unit-section{animation:fadeSlideIn .5s ease both;}
+.unit-section:nth-child(2){animation-delay:.1s;}
+.unit-section:nth-child(3){animation-delay:.15s;}
+
+/* search highlight */
+mark.hl{background:rgba(255,229,0,0.3);color:var(--neon-yellow);border-radius:2px;padding:0 2px;}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-badge">* ملحوظه:يرجي الضغط على العنصر لإظهار الترجمه او الشرح <br>*ملحوظه:اضغط على اي كلمه في الشرح لإظهار ترجمه الكلمه </div>
+  <h1 class="site-title">『 ÄḶ.ḊЁḶṚ 』 & 『 Ḷ.Ö.Ṛ.Ḋ 』</h1>
+  <div class="neon-line"></div>
+  <p class="site-sub">مرجع شاملة للغة الإنجليزية · الصف الثالث 
+  الثانوي ·   2026</p>
+</header>
+
+<!-- NAV -->
+<nav class="top-nav">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 ابحث عن وحدة أو كلمة...">
+    <button class="btn-neon" onclick="doSearch()">بحث</button>
+  </div>
+  <span style="font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--text-muted);">12 UNITS LOADED</span>
+  <div class="progress-bar-wrap" style="position:absolute;bottom:0;right:0;left:0;height:3px;">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+</nav>
+
+<!-- TOC -->
+<section class="toc-section">
+  <div class="section-label">// TABLE OF CONTENTS</div>
+  <div class="toc-grid">
+    <a href="#u1" class="toc-card"><span class="toc-num">U.01</span>الوحدة الأولى - Journalism</a>
+    <a href="#u2" class="toc-card"><span class="toc-num">U.02</span>الوحدة الثانية - Women in History</a>
+    <a href="#u3" class="toc-card"><span class="toc-num">U.03</span>الوحدة الثالثة - Beyond the Earth</a>
+    <a href="#u4" class="toc-card"><span class="toc-num">U.04</span>الوحدة الرابعة - Work-Life Balance</a>
+    <a href="#u5" class="toc-card"><span class="toc-num">U.05</span>الوحدة الخامسة - Changing World of Work</a>
+    <a href="#u6" class="toc-card"><span class="toc-num">U.06</span>الوحدة السادسة - Causative</a>
+    <a href="#u7" class="toc-card"><span class="toc-num">U.07</span>الوحدة السابعة - Meaningful Lives</a>
+    <a href="#u8" class="toc-card"><span class="toc-num">U.08</span>الوحدة الثامنة - Transport</a>
+    <a href="#u9" class="toc-card"><span class="toc-num">U.09</span>الوحدة التاسعة - Folklore & Customs</a>
+    <a href="#u10" class="toc-card"><span class="toc-num">U.10</span>الوحدة العاشرة - Archaeology</a>
+    <a href="#u11" class="toc-card"><span class="toc-num">U.11</span>الوحدة الحادية عشرة - Self-improvement</a>
+    <a href="#u12" class="toc-card"><span class="toc-num">U.12</span>الوحدة الثانية عشرة - Myths & Legends</a>
+  </div>
+</section>
+
+<main class="main">
+
+<!-- ═══════════════════════ UNIT 1 ═══════════════════════ -->
+<section class="unit-section" id="u1">
+  <div class="unit-header">
+    <div class="unit-icon">📰</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 01 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Journalism · الصحافة</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <span class="vocab-word">Tabloid</span>
+      <span class="vocab-meaning">صحيفة شعبية صغيرة</span>
+      <span class="vocab-example">The tabloid published shocking stories.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Broadsheet</span>
+      <span class="vocab-meaning">صحيفة رسمية كبيرة</span>
+      <span class="vocab-example">She reads a broadsheet every morning.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Piracy</span>
+      <span class="vocab-meaning">قرصنة المحتوى</span>
+      <span class="vocab-example">Online piracy is a serious issue.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Claim</span>
+      <span class="vocab-meaning">يزعم / يدّعي</span>
+      <span class="vocab-example">He claimed he was innocent.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Investigate</span>
+      <span class="vocab-meaning">يحقق في موضوع</span>
+      <span class="vocab-example">Police are investigating the case.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Casualties</span>
+      <span class="vocab-meaning">ضحايا في حادثة</span>
+      <span class="vocab-example">There were no casualties in the flood.</span>
+    </div>
+    <div class="vocab-card">
+      <span class="vocab-word">Compensate</span>
+      <span class="vocab-meaning">يعوض عن خسارة</span>
+      <span class="vocab-example">They were compensated for their loss.</span>
+    </div>
+  </div>
+
+  <div class="subsection-title">Grammar – الماضي البسيط والمستمر</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Past Simple · الماضي البسيط</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          فعل + <code>ed</code> / التصريف الثاني · النفي: <code>didn't + مصدر</code> · السؤال: <code>Did + مصدر</code>
+          <p style="margin-top:8px;font-size:14px;color:var(--text-muted);">الكلمات الدالة: <span data-tip="في الماضي">ago</span>, <span data-tip="أمس">yesterday</span>, <span data-tip="الأسبوع الماضي">last week</span>, <span data-tip="قبل مدة">in the past</span></p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">The report was written by the editor. (Passive)</span>
+          <button class="inline-copy" onclick="copyText(this,'The report was written by the editor.')">COPY</button>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She didn't claim anything wrong.</span>
+          <button class="inline-copy" onclick="copyText(this,'She didn\'t claim anything wrong.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Past Continuous · الماضي المستمر</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>was/were + V-ing</code> · يصف حدث مستمر في وقت محدد في الماضي
+          <p style="margin-top:8px;font-size:14px;">روابط مهمة: <code>While / As / Just as</code> → بعدها "مستمر" | <code>When</code> → غالباً بعدها "بسيط"</p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She was investigating the story when he called.</span>
+          <button class="inline-copy" onclick="copyText(this,'She was investigating the story when he called.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Media Bias · التحيز الإعلامي</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <strong style="color:var(--neon-cyan);">Bias by Placement</strong> – التحيز بوضع الخبر في مكان مميز (أول الصفحة)<br>
+          <strong style="color:var(--neon-green);">Bias by Omission</strong> – التحيز بحذف معلومات تغير رأيك<br>
+          <strong style="color:var(--neon-pink);">Bias by Spin</strong> – التحيز بالكلام واستخدام عواطف بدل الحقائق
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 01 · SELF CHECK</div>
+    <div id="q1c"></div>
+    <button class="btn-check" onclick="checkQ('q1c','fb1c',Q1)">CHECK ANSWERS</button>
+    <div id="fb1c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 2 ═══════════════════════ -->
+<section class="unit-section" id="u2">
+  <div class="unit-header">
+    <div class="unit-icon">🧍🏻‍♀️</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 02 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Women in History · المرأة في التاريخ</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Contribution</span><span class="vocab-meaning">مساهمة مفيدة للمجتمع</span><span class="vocab-example">Her contribution was vital.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Influential</span><span class="vocab-meaning">مؤثر قوي على الآخرين</span><span class="vocab-example">She was an influential scientist.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Determination</span><span class="vocab-meaning">عزيمة وإصرار</span><span class="vocab-example">Success needs determination.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Overcome</span><span class="vocab-meaning">يتغلب على صعوبات</span><span class="vocab-example">She overcame all obstacles.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Stereotypes</span><span class="vocab-meaning">صورة نمطية ثابتة وغلط</span><span class="vocab-example">We must break stereotypes.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Prejudice</span><span class="vocab-meaning">تحيز ضد فئة</span><span class="vocab-example">Prejudice limits opportunities.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Physicist</span><span class="vocab-meaning">عالم فيزياء</span><span class="vocab-example">Marie Curie was a physicist.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Award / Prize</span><span class="vocab-meaning">جائزة رسمية / جائزة مسابقة</span><span class="vocab-example">She won the Nobel Prize.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – المضارع التام والمضارع التام المستمر</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Present Perfect · المضارع التام</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>has/have + P.P</code> · حدث بدأ في الماضي وله أثر الآن
+          <p style="margin-top:8px;font-size:14px;">الكلمات الدالة: <code>since</code> (نقطة بداية) | <code>for</code> (مدة زمنية) | <code>already / just / yet</code></p>
+        </div>
+        <div class="rule-box" style="margin-top:12px;">
+          <span class="rule-label">⚠️ TRICK – الفرق الجوهري</span>
+          <code>Have been to</code> = ذهب وعاد (وجه→وجه)<br>
+          <code>Have gone to</code> = ذهب ولم يعد (لسه هناك)
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I haven't seen him since he traveled.</span>
+          <button class="inline-copy" onclick="copyText(this,'I haven\'t seen him since he traveled.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Present Perfect Continuous · المضارع التام المستمر</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>has/have + been + V-ing</code> · حدث بدأ ولسه شغال لحد دلوقتي، يركز على "استهلاك الوقت"
+          <p style="margin-top:8px;font-size:14px;">غالباً بتلاقي: <code>all day</code> أو <code>still</code></p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She has been working on her research for years.</span>
+          <button class="inline-copy" onclick="copyText(this,'She has been working on her research for years.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Adverbs · الظروف (Significantly / Significant)</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code style="color:var(--neon-cyan);">Significant</code> = صفة (تصف اسم) | <code style="color:var(--neon-green);">Significantly</code> = ظرف (تصف فعل / صفة)<br>
+          خلي بالك: الصفة تيجي قبل الاسم أو بعد "to be" | الظرف بيوصف الفعل
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 02 · SELF CHECK</div>
+    <div id="q2c"></div>
+    <button class="btn-check" onclick="checkQ('q2c','fb2c',Q2)">CHECK ANSWERS</button>
+    <div id="fb2c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 3 ═══════════════════════ -->
+<section class="unit-section" id="u3">
+  <div class="unit-header">
+    <div class="unit-icon">🚀</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 03 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Beyond the Earth · ما وراء الأرض</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Astronaut</span><span class="vocab-meaning">رائد فضاء</span><span class="vocab-example">The astronaut orbited Earth.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Astronomer</span><span class="vocab-meaning">عالم فلك</span><span class="vocab-example">The astronomer studied Mars.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Immersive</span><span class="vocab-meaning">غامر (تكنولوجيا VR)</span><span class="vocab-example">An immersive VR experience.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Implement</span><span class="vocab-meaning">ينفذ نظاماً أو خطة</span><span class="vocab-example">They implemented new tech.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Spectacular</span><span class="vocab-meaning">مذهل / رائع</span><span class="vocab-example">The view was spectacular.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Mass-produced</span><span class="vocab-meaning">مُنتج بكميات كبيرة</span><span class="vocab-example">Rockets are not mass-produced.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Spacecraft</span><span class="vocab-meaning">مركبة فضائية</span><span class="vocab-example">The spacecraft landed safely.</span></div>
+    <div class="vocab-card"><span class="vocab-word">On a grand scale</span><span class="vocab-meaning">على نطاق واسع جداً</span><span class="vocab-example">Space is explored on a grand scale.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – أشكال المستقبل</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Future Continuous · المستقبل المستمر</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>will be + V-ing</code> · حدث هيكون شغال في وقت محدد في المستقبل
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">By 7 AM, she will be training in the simulator.</span>
+          <button class="inline-copy" onclick="copyText(this,'By 7 AM, she will be training in the simulator.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Future Perfect · المستقبل التام</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>will have + P.P</code> · حدث هيخلص قبل وقت معين في المستقبل، دايماً معاه "By"
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">By 2030, I will have graduated.</span>
+          <button class="inline-copy" onclick="copyText(this,'By 2030, I will have graduated.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Will vs Going to · الفرق المهم</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code style="color:var(--neon-cyan);">Will</code> = قرار سريع، حقيقة مستقبلية، بدون دليل<br>
+          <code style="color:var(--neon-green);">Going to</code> = نية مسبقة، أو تنبؤ بدليل قوي قدام عينك
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">Look at those clouds! It's going to rain.</span>
+          <button class="inline-copy" onclick="copyText(this,'Look at those clouds! It\'s going to rain.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Derivations · الاشتقاقات المهمة</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code style="color:var(--neon-cyan);">Innovate</code> (فعل) → <code style="color:var(--neon-green);">Innovative</code> (صفة) → <code style="color:var(--neon-yellow);">Innovation</code> (اسم)<br>
+          في الامتحانات: لازم تعرف تفرق بينهم حسب موقعهم في الجملة
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 03 · SELF CHECK</div>
+    <div id="q3c"></div>
+    <button class="btn-check" onclick="checkQ('q3c','fb3c',Q3)">CHECK ANSWERS</button>
+    <div id="fb3c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 4 ═══════════════════════ -->
+<section class="unit-section" id="u4">
+  <div class="unit-header">
+    <div class="unit-icon">⚖️</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 04 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Work-Life Balance · التوازن في الحياة</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Burnout</span><span class="vocab-meaning">الإنهاك من كثر الشغل</span><span class="vocab-example">She suffered from burnout.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Well-being</span><span class="vocab-meaning">الصحة النفسية والجسدية</span><span class="vocab-example">Exercise improves well-being.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Mental Health</span><span class="vocab-meaning">الصحة العقلية</span><span class="vocab-example">Mental health matters.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Cope with</span><span class="vocab-meaning">يتأقلم مع / يتحمل الضغوط</span><span class="vocab-example">She copes with stress well.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Exhausted</span><span class="vocab-meaning">منهك جداً (Extremely tired)</span><span class="vocab-example">He was exhausted after work.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Manage</span><span class="vocab-meaning">يدير وقته أو ضغطه</span><span class="vocab-example">Can you manage the deadline?</span></div>
+    <div class="vocab-card"><span class="vocab-word">Self-care</span><span class="vocab-meaning">العناية بالذات</span><span class="vocab-example">Self-care is not selfish.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Procrastination</span><span class="vocab-meaning">المماطلة / التأجيل</span><span class="vocab-example">Procrastination kills productivity.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Modals الأفعال الناقصة</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Advice & Suggestion · النصيحة والاقتراح</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">ADVICE</span>
+          <code>Should / Ought to</code> → للنصيحة في الحاضر (لازم تعمل كذا)<br>
+          <code>Could</code> → لتقديم اقتراح (ممكن تعمل كذا)
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">You should take a break to avoid burnout.</span>
+          <button class="inline-copy" onclick="copyText(this,'You should take a break to avoid burnout.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Regret · الندم في الماضي</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">REGRET / BLAME</span>
+          <code>Should have + P.P</code> → كان المفروض تعمل كذا (بس إنت معملتش)<br>
+          <code>Shouldn't have + P.P</code> → مكنتش المفروض تعمل عملانه
+          <p style="margin-top:8px;font-size:13px;color:var(--neon-pink);">⚠️ تريكة: دي بتيجي كتير في الامتحانات عشان تعبر عن "اللوم" (Blame)</p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I should have managed my time better.</span>
+          <button class="inline-copy" onclick="copyText(this,'I should have managed my time better.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Necessity · الضرورة والالتزام</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">NECESSITY</span>
+          <code>Must</code> → إلزام داخلي (أنا لازم أذاكر / دعوة حارة)<br>
+          <code>Have to</code> → إلزام خارجي (قانون، قواعد مدرسة)<br>
+          <code>Needn't / Don't have to</code> → مش ضروري تعمل كذا (مش حرام لو عملته)
+          <p style="margin-top:8px;font-size:13px;color:var(--neon-pink);">⚠️ الديلر: إزاي تفرق بين Mustn't و Don't have to → Mustn't = تحريم ومنع قاطع | Don't have to = مش ضروري</p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">You mustn't ignore your mental health.</span>
+          <button class="inline-copy" onclick="copyText(this,'You mustn\'t ignore your mental health.')">COPY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 04 · SELF CHECK</div>
+    <div id="q4c"></div>
+    <button class="btn-check" onclick="checkQ('q4c','fb4c',Q4)">CHECK ANSWERS</button>
+    <div id="fb4c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 5 ═══════════════════════ -->
+<section class="unit-section" id="u5">
+  <div class="unit-header">
+    <div class="unit-icon">💻</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 05 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Changing World of Work · عالم العمل المتغير</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Freelance</span><span class="vocab-meaning">عمل حر لحساب نفسك</span><span class="vocab-example">She works as a freelance writer.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Remote working</span><span class="vocab-meaning">العمل من البيت</span><span class="vocab-example">Remote working is now common.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Virtual meeting</span><span class="vocab-meaning">اجتماع افتراضي (Zoom)</span><span class="vocab-example">We had a virtual meeting today.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Flexible</span><span class="vocab-meaning">مرن (تقدر تغير وقتك)</span><span class="vocab-example">A flexible schedule helps.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Multitasking</span><span class="vocab-meaning">تعدد المهام في نفس الوقت</span><span class="vocab-example">Multitasking reduces focus.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Switch off</span><span class="vocab-meaning">يفصل عن الشغل ليرتاح</span><span class="vocab-example">Learn to switch off after work.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Concentrate</span><span class="vocab-meaning">يركز</span><span class="vocab-example">I can't concentrate in noise.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Technical</span><span class="vocab-meaning">فني أو تقني</span><span class="vocab-example">Technical skills are in demand.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Gerund & Infinitive</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Verbs + Gerund (v-ing) فقط</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">GERUND ONLY</span>
+          <code>suggest, avoid, enjoy, admit, deny, fancy, imagine</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I enjoy working from home.</span>
+          <button class="inline-copy" onclick="copyText(this,'I enjoy working from home.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Verbs + Infinitive (to + مصدر) فقط</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">INFINITIVE ONLY</span>
+          <code>want, hope, plan, decide, agree, offer, promise, refuse</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She decided to work remotely.</span>
+          <button class="inline-copy" onclick="copyText(this,'She decided to work remotely.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">الأفعال "المحيرة" – معناها بيتغير!</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code style="color:var(--neon-cyan);">Stop to do</code> = وقف "لكي" يفعل شيء (كان ماشي ووقف عشان يشرب)<br>
+          <code style="color:var(--neon-green);">Stop doing</code> = وقف "عن" فعل شيء نهائياً (بطل سجاير مثلاً)<br><br>
+          <code style="color:var(--neon-cyan);">Remember/Forget to do</code> = يفتكر إنه "لسه هيعمل" الحاجة<br>
+          <code style="color:var(--neon-green);">Remember/Forget doing</code> = يفتكر حاجة "عملها" في الماضي
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">Remember to send the report tomorrow.</span>
+          <button class="inline-copy" onclick="copyText(this,'Remember to send the report tomorrow.')">COPY</button>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I remember meeting her at the conference.</span>
+          <button class="inline-copy" onclick="copyText(this,'I remember meeting her at the conference.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Phrasal Verbs · الأفعال الاصلاحية</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code>Log in/on</code> = يسجل دخول | <code>Log off/out</code> = يسجل خروج<br>
+          <code>Turn up/down</code> = يعلي أو يوطي الصوت | <code>Mute</code> = يكتم الصوت<br><br>
+          ⚠️ الديلر: في الفيديو المستر نبه إن <code>Look forward to</code>, <code>Object to</code>, <code>Be used to</code>, <code>In addition to</code> → بعدها (v-ing) مش مصدر!
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 05 · SELF CHECK</div>
+    <div id="q5c"></div>
+    <button class="btn-check" onclick="checkQ('q5c','fb5c',Q5)">CHECK ANSWERS</button>
+    <div id="fb5c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 6 ═══════════════════════ -->
+<section class="unit-section" id="u6">
+  <div class="unit-header">
+    <div class="unit-icon">🔧</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 06 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Causative · الجملة السببية</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Productivity</span><span class="vocab-meaning">الإنتاجية</span><span class="vocab-example">How can we boost productivity?</span></div>
+    <div class="vocab-card"><span class="vocab-word">Efficiency</span><span class="vocab-meaning">الكفاءة</span><span class="vocab-example">Efficiency saves time and money.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Analysis</span><span class="vocab-meaning">تحليل بيانات أو نتائج</span><span class="vocab-example">Data analysis is important.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Decline</span><span class="vocab-meaning">ينخفض أو يرفض</span><span class="vocab-example">Sales declined this quarter.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Vary</span><span class="vocab-meaning">يتنوع أو يختلف</span><span class="vocab-example">Results vary by region.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Assess</span><span class="vocab-meaning">يقيّم مستوى الموظفين</span><span class="vocab-example">We assess staff regularly.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Progress</span><span class="vocab-meaning">التقدم أو التطور</span><span class="vocab-example">Her progress is impressive.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Output</span><span class="vocab-meaning">المخرجات أو ناتج العمل</span><span class="vocab-example">The output was high this week.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Causative (Have/Get)</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Active Causative · مبني للمعلوم</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">HAVE – ACTIVE</span>
+          <code>have + شخص + مصدر (بدون to)</code><br>
+          مثال: <code>I had the mechanic fix my car.</code> = خليت الميكانيكي يصلح عربيتي
+        </div>
+        <div class="rule-box" style="margin-top:8px;">
+          <span class="rule-label">GET – ACTIVE</span>
+          <code>get + شخص + to + مصدر</code><br>
+          مثال: <code>I got the mechanic to fix my car.</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I had the manager assess my performance.</span>
+          <button class="inline-copy" onclick="copyText(this,'I had the manager assess my performance.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Passive Causative · مبني للمجهول</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">PASSIVE</span>
+          <code>Have/Get + الشيء + P.P (التصريف الثالث)</code><br>
+          ده الأسهل والأهم في الامتحانات!<br>
+          مثال: <code>I had my car fixed.</code> أو <code>I got my car fixed.</code>
+          <p style="margin-top:8px;font-size:13px;color:var(--text-muted);">(عربيتي اتصلحت – مش مهم مين اللي عملها)</p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She had her salary increased last month.</span>
+          <button class="inline-copy" onclick="copyText(this,'She had her salary increased last month.')">COPY</button>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">I got my report reviewed by the manager.</span>
+          <button class="inline-copy" onclick="copyText(this,'I got my report reviewed by the manager.')">COPY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 06 · SELF CHECK</div>
+    <div id="q6c"></div>
+    <button class="btn-check" onclick="checkQ('q6c','fb6c',Q6)">CHECK ANSWERS</button>
+    <div id="fb6c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 7 ═══════════════════════ -->
+<section class="unit-section" id="u7">
+  <div class="unit-header">
+    <div class="unit-icon">🌟</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 07 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Meaningful Lives · حياة ذات معنى</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Ambition</span><span class="vocab-meaning">الطموح</span><span class="vocab-example">Her ambition led her far.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Obstacles</span><span class="vocab-meaning">عقبات في المذاكرة</span><span class="vocab-example">Overcome your obstacles.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Inspirational</span><span class="vocab-meaning">ملهم (قصة نجاح من الصفر)</span><span class="vocab-example">Her story is inspirational.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Specialise in</span><span class="vocab-meaning">يتخصص في مجال معين</span><span class="vocab-example">He specialises in surgery.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Role model</span><span class="vocab-meaning">قدوة</span><span class="vocab-example">She is a role model for many.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Against all odds</span><span class="vocab-meaning">رغم كل الظروف والتوقعات</span><span class="vocab-example">He succeeded against all odds.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Contribution</span><span class="vocab-meaning">مساهمة (اكترت ثاني أهميتها)</span><span class="vocab-example">His contribution changed things.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Pioneer</span><span class="vocab-meaning">رائد (أول واحد يعمل حاجة)</span><span class="vocab-example">She was a pioneer in AI.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Past Perfect</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Past Perfect · الماضي التام</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>had + P.P</code> · ده "أقدم زمن في التاريخ" – الحدث الأقدم بياخد had
+          <p style="margin-top:8px;">روابط ذهبية: <code>After / As soon as</code> (بعدها الأقدم) | <code>Before / By the time</code> (بعدها الأحدث)</p>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She had already achieved her goals before she turned 30.</span>
+          <button class="inline-copy" onclick="copyText(this,'She had already achieved her goals before she turned 30.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">No sooner / Hardly / Scarcely · تريكة الانقلاب</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">INVERSION TRICK</span>
+          لو بدأنا بيهم الجملة، بنعمل "سؤال" يعني تقول:<br>
+          <code>No sooner HAD he started ...</code><br>
+          No sooner بتاخد <code>than</code> | Hardly/Scarcely بياخدوا <code>when</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">No sooner had she arrived than the event started.</span>
+          <button class="inline-copy" onclick="copyText(this,'No sooner had she arrived than the event started.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Derivations · Inspire / Inspiration / Inspirational</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code>Inspire</code> (فعل) = يلهم | <code>Inspiration</code> (اسم) = إلهام<br>
+          <code>Inspirational</code> (صفة) = ملهم (يوصف الشخص أو القصة)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 07 · SELF CHECK</div>
+    <div id="q7c"></div>
+    <button class="btn-check" onclick="checkQ('q7c','fb7c',Q7)">CHECK ANSWERS</button>
+    <div id="fb7c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 8 ═══════════════════════ -->
+<section class="unit-section" id="u8">
+  <div class="unit-header">
+    <div class="unit-icon">🚆</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 08 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Transport & Technology · المواصلات والتكنولوجيا</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Monorail</span><span class="vocab-meaning">القطار أحادي السكة (مشهور في مصر)</span><span class="vocab-example">Cairo has a monorail system.</span></div>
+    <div class="vocab-card"><span class="vocab-word">High-speed railway</span><span class="vocab-meaning">السكك الحديدية فائقة السرعة</span><span class="vocab-example">The high-speed railway is faster.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Expansion</span><span class="vocab-meaning">التوسع في شبكة الطرق</span><span class="vocab-example">Road expansion is needed.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Sustainability</span><span class="vocab-meaning">الاستدامة (الحفاظ على البيئة)</span><span class="vocab-example">Sustainability is our goal.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Public transport</span><span class="vocab-meaning">المواصلات العامة</span><span class="vocab-example">Use public transport more.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Interchange station</span><span class="vocab-meaning">محطة تبادلية (زي رمسيس)</span><span class="vocab-example">The interchange station is busy.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Network</span><span class="vocab-meaning">شبكة (طرق أو إنترنت)</span><span class="vocab-example">The transport network improved.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Solar-powered</span><span class="vocab-meaning">يعمل بالطاقة الشمسية</span><span class="vocab-example">Solar-powered buses are green.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Passive Voice (الماضي في المجهول)</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Past Perfect Passive · الماضي التام في المجهول</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>had been + P.P</code><br>
+          مثال: بدل "أنا كنت خلصت الواجب" → <code>The homework had been finished.</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">After the car had been repaired, I drove it home.</span>
+          <button class="inline-copy" onclick="copyText(this,'After the car had been repaired, I drove it home.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Past Simple Passive · الماضي البسيط المجهول</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>was/were + P.P</code><br>
+          تريكة المستر: دايماً ابص على الكلمة الأولى – لو هي "جماد" أو مش هي اللي تقدر تعمل الفعل → Passive<br>
+          <em style="color:var(--text-muted);font-size:13px;">The car, The report, The road → يبقى لازم تختار was/were</em>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">The new metro line was built in record time.</span>
+          <button class="inline-copy" onclick="copyText(this,'The new metro line was built in record time.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Renewable vs Sustainable · الفرق المهم</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code style="color:var(--neon-cyan);">Renewable</code> = متجدد (الطاقة زي الشمس والرياح – بيتجدد تلقائياً)<br>
+          <code style="color:var(--neon-green);">Sustainable</code> = مستدام (النظام أو الطريقة اللي بنحافظ بيها على الموارد للأجيال الجاية)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 08 · SELF CHECK</div>
+    <div id="q8c"></div>
+    <button class="btn-check" onclick="checkQ('q8c','fb8c',Q8)">CHECK ANSWERS</button>
+    <div id="fb8c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 9 ═══════════════════════ -->
+<section class="unit-section" id="u9">
+  <div class="unit-header">
+    <div class="unit-icon">🏺</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 09 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Folklore & Customs · التراث والعادات</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Folklore</span><span class="vocab-meaning">التراث الشعبي (قصص وأغاني)</span><span class="vocab-example">Egyptian folklore is rich.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Legacy</span><span class="vocab-meaning">الإرث / ميراث للأجيال القادمة</span><span class="vocab-example">Her legacy lives on.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Appreciation</span><span class="vocab-meaning">التقدير (الاسم من appreciate)</span><span class="vocab-example">Show appreciation for culture.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Influential</span><span class="vocab-meaning">صاحب قدرة على تغيير آراء الآخرين</span><span class="vocab-example">A highly influential tradition.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Storyteller</span><span class="vocab-meaning">الشخص الذي يحكي الحكايات</span><span class="vocab-example">He was a great storyteller.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Cultural Heritage</span><span class="vocab-meaning">التراث الثقافي من أجدادنا</span><span class="vocab-example">Preserve our cultural heritage.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Wisdom</span><span class="vocab-meaning">الحكمة بناءً على الخبرة</span><span class="vocab-example">Elders pass on their wisdom.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Dialect</span><span class="vocab-meaning">لهجة منطقة معينة</span><span class="vocab-example">Each region has its dialect.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Used to / Would / Be used to</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Used to · العادة التي انتهت</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>Subject + used to + مصدر</code><br>
+          المعنى: كان بيعمل كذا زمان ودلوقتي بطل<br>
+          النفي: <code>didn't use to</code> (لاحظ حذف الـ d) | السؤال: <code>Did + use to</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">People used to tell stories around the fire.</span>
+          <button class="inline-copy" onclick="copyText(this,'People used to tell stories around the fire.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Be/Get used to · العادة المستمرة أو المتأقلمة</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">FORMULA</span>
+          <code>Subject + (am/is/are/was/were) + used to + (v-ing / Noun)</code><br>
+          المعنى: أنا متعود على الحاجة دي دلوقتي أو بدأت أتأقلم<br>
+          مثال: <code>I am used to the hot weather in Egypt.</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She is used to waking up early for prayers.</span>
+          <button class="inline-copy" onclick="copyText(this,'She is used to waking up early for prayers.')">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Would · للعادات المتكررة في الماضي</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">TRICK</span>
+          <code>Subject + would + مصدر</code> · بس بشرطها:<br>
+          – بتوصف "أفعال متكررة" (Action verbs) فقط زي: run, play, visit<br>
+          – ممنوع تيجي مع "أفعال الحالة" (State verbs) زي: be, have, like, love, know<br>
+          ✅ <code>When I was young, I would play football.</code><br>
+          ❌ <code>I would be tall.</code> (غلط – لازم used to)
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">Grandparents would gather the family every Friday.</span>
+          <button class="inline-copy" onclick="copyText(this,'Grandparents would gather the family every Friday.')">COPY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 09 · SELF CHECK</div>
+    <div id="q9c"></div>
+    <button class="btn-check" onclick="checkQ('q9c','fb9c',Q9)">CHECK ANSWERS</button>
+    <div id="fb9c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 10 ═══════════════════════ -->
+<section class="unit-section" id="u10">
+  <div class="unit-header">
+    <div class="unit-icon">🗿</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 10 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Archaeology & Exploration · الآثار والاستكشافات</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Archaeology</span><span class="vocab-meaning">دراسة الحضارات القديمة من خلال الآثار</span><span class="vocab-example">Archaeology reveals the past.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Archaeologist</span><span class="vocab-meaning">عالم آثار</span><span class="vocab-example">The archaeologist found a tomb.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Excavate</span><span class="vocab-meaning">يحفر في الأرض لإخراج الآثار</span><span class="vocab-example">They excavated the ancient site.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Tomb</span><span class="vocab-meaning">مقبرة (لا تخلط مع الـ Room!)</span><span class="vocab-example">The pharaoh's tomb was discovered.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Artifacts</span><span class="vocab-meaning">قطع أثرية (تماثيل، أواني)</span><span class="vocab-example">Museum artifacts are priceless.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Monument</span><span class="vocab-meaning">أثر/نصب تذكاري كبير</span><span class="vocab-example">The monument is 3000 years old.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Ruins</span><span class="vocab-meaning">أنقاض المباني المهدومة</span><span class="vocab-example">We visited the Roman ruins.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Preserve</span><span class="vocab-meaning">يحمي الشيء من التلف والضياع</span><span class="vocab-example">We must preserve our history.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Reported Speech · الكلام المنقول</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Reporting Verbs · أفعال القول</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">BASICS</span>
+          لو جملة خبرية: بنستخدم <code>said</code> (بدون إيه) أو <code>told</code> (ولازم وراها مفعول)<br>
+          لو سؤال: بنستخدم <code>asked</code> أو <code>wondered</code>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Tense Shift · تحويل الأزمنة (الخطوة الأهم)</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">BACKSHIFT</span>
+          ماضي بسيط → <code>had + P.P</code><br>
+          مضارع بسيط → ماضي بسيط<br>
+          مضارع مستمر → ماضي مستمر<br>
+          مضارع تام → ماضي تام<br>
+          Will → <code>Would</code> | Can → <code>Could</code> | May → <code>Might</code>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Time & Place Shift · تحويل الكلمات الزمانية والمكانية</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code>Now</code> → Then | <code>Today</code> → That day | <code>Yesterday</code> → The day before<br>
+          <code>Tomorrow</code> → The following day | <code>Here</code> → There | <code>This</code> → That
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Reported Questions · ترتيب السؤال المنقول</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">TRICK: ترتيب الجملة العادية</span>
+          في السؤال المنقول، نرجع ترتيب الجملة لأصلها (فاعل ثم فعل) مش ترتيب السؤال<br>
+          ❌ <code>He asked me where **was** I.</code><br>
+          ✅ <code>He asked me where **I was**.</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">She asked the archaeologist what he had found.</span>
+          <button class="inline-copy" onclick="copyText(this,'She asked the archaeologist what he had found.')">COPY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 10 · SELF CHECK</div>
+    <div id="q10c"></div>
+    <button class="btn-check" onclick="checkQ('q10c','fb10c',Q10)">CHECK ANSWERS</button>
+    <div id="fb10c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 11 ═══════════════════════ -->
+<section class="unit-section" id="u11">
+  <div class="unit-header">
+    <div class="unit-icon">🎯</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 11 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Self-improvement · تطوير الذات</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Self-improvement</span><span class="vocab-meaning">عملية تحسين قدراتك وتصرفاتك</span><span class="vocab-example">Self-improvement takes effort.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Productivity</span><span class="vocab-meaning">معدل العمل اللي بتنجزه في وقت معين</span><span class="vocab-example">Increase your productivity.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Time management</span><span class="vocab-meaning">مهارة تنظيم وقتك بين المذاكرة والراحة</span><span class="vocab-example">Good time management is key.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Well-being</span><span class="vocab-meaning">الصحة الجسدية والنفسية</span><span class="vocab-example">Prioritise your well-being.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Motivation</span><span class="vocab-meaning">الطاقة الدافعة لتكمل المذاكرة</span><span class="vocab-example">Find your motivation.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Discipline</span><span class="vocab-meaning">الانضباط (إلزام نفسك لحد ما تكمل)</span><span class="vocab-example">Discipline leads to success.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Mindfulness</span><span class="vocab-meaning">اليقظة الذهنية (إنت فاهم إنت بتعمل إيه)</span><span class="vocab-example">Practice mindfulness daily.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Resilience</span><span class="vocab-meaning">المرونة النفسية (قدرتك على العودة بعد الفشل)</span><span class="vocab-example">Build your resilience.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Compound Adjectives · الصفات المركبة</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">القاعدة العامة للصفات المركبة</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">RULE</span>
+          الصفة المركبة = اثنين (أو أكتر) من الكلمات بينهم شرطة (-) قبل الاسم<br>
+          مثال: <code>a well-known doctor</code> ✅ | <code>The doctor is well known</code> ✅ (بدون شرطة بعد الاسم)
+        </div>
+        <div class="rule-box" style="margin-top:8px;">
+          <span class="rule-label">أشكال الصفات المركبة</span>
+          صفة + اسم + ed: <code>cold-blooded</code>, <code>blue-eyed</code><br>
+          صفة + تصريف ثالث: <code>well-educated</code>, <code>densely-populated</code><br>
+          رقم + اسم (مفرد!): <code>a five-star**s** hotel</code> ❌ → <code>a five-star hotel</code> ✅<br>
+          صفة + v-ing: <code>good-looking</code>, <code>long-lasting</code>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">SMART Goals · إزاي تحدد هدفك</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <strong style="color:var(--neon-cyan);">S</strong>pecific (محدد) |
+          <strong style="color:var(--neon-green);">M</strong>easurable (قابل للقياس) |
+          <strong style="color:var(--neon-yellow);">A</strong>chievable (يمكن تحقيقه) |
+          <strong style="color:var(--neon-pink);">R</strong>elevant (مرتبط بأهدافك) |
+          <strong style="color:var(--neon-purple);">T</strong>ime-bound (محدد بوقت)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-title">// UNIT 11 · SELF CHECK</div>
+    <div id="q11c"></div>
+    <button class="btn-check" onclick="checkQ('q11c','fb11c',Q11)">CHECK ANSWERS</button>
+    <div id="fb11c" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ UNIT 12 ═══════════════════════ -->
+<section class="unit-section" id="u12">
+  <div class="unit-header">
+    <div class="unit-icon">🐉</div>
+    <div class="unit-title-wrap">
+      <span class="unit-tag">UNIT 12 // LANGUAGE NOTES</span>
+      <h2 class="unit-title">Myths & Legends · الأساطير والقصص الخرافية</h2>
+    </div>
+  </div>
+
+  <div class="subsection-title">Key Vocabulary</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><span class="vocab-word">Myth</span><span class="vocab-meaning">قصة قديمة خيالية (آلهة يونانية)</span><span class="vocab-example">Greek myths are fascinating.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Legend</span><span class="vocab-meaning">أسطورة تاريخية (قد تكون حقيقية)</span><span class="vocab-example">The legend of King Arthur.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Fable</span><span class="vocab-meaning">حكاية رمزية فيها حيوانات ودرس أخلاقي</span><span class="vocab-example">Aesop's fables teach lessons.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Moral</span><span class="vocab-meaning">الدرس المستفاد من القصة</span><span class="vocab-example">What is the moral of the story?</span></div>
+    <div class="vocab-card"><span class="vocab-word">Monster</span><span class="vocab-meaning">وحش في الأساطير</span><span class="vocab-example">The hero fought the monster.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Heroic</span><span class="vocab-meaning">صفة للأفعال الشجاعة</span><span class="vocab-example">His heroic act saved many lives.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Magical</span><span class="vocab-meaning">شيء متعلق بالسحر والخيال</span><span class="vocab-example">The magical sword glowed.</span></div>
+    <div class="vocab-card"><span class="vocab-word">Incredible</span><span class="vocab-meaning">شيء لا يصدق (لا يصدق!)</span><span class="vocab-example">The story was incredible.</span></div>
+  </div>
+
+  <div class="subsection-title">Grammar – Relative Clauses · ضمائر الوصل</div>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">الضمائر الأساسية</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">RELATIVE PRONOUNS</span>
+          <code>Who</code> = للعاقل (فاعل أو مفعول) |
+          <code>Which</code> = لغير العاقل (أو لوصف جملة كاملة) |
+          <code>Whom</code> = للمفعول فقط (ويبقى بعده حرف جر غالباً) |
+          <code>That</code> = للعاقل وغير العاقل (بس ممنوع بعد "فصلة" أو حرف جر) |
+          <code>Whose</code> = للملكية (بيجي قبلها المالك وبعدها الشيء المملوك) |
+          <code>Where</code> = للمكان | <code>When</code> = للزمان
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">Where vs Which · التريكة الكبرى</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="pullquote">
+          <code>Where</code> = بنعمل بيها حاجة جوه المكان → The house <strong>where</strong> I live<br>
+          <code>Which</code> = بنتكلم عن المكان نفسه أو فيه حرف جر → The house <strong>which</strong> I bought / The house <strong>in which</strong> I live
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-header" onclick="toggleAcc(this)">
+        <span class="acc-label">ضمير الوصل كفاعل المنهج (تريكة 3 جمل)</span>
+        <span class="acc-icon">+</span>
+      </div>
+      <div class="acc-body">
+        <div class="rule-box">
+          <span class="rule-label">TRICK 1 – ضمير الوصل كفاعل</span>
+          بنحذف الضمير وبنحط (v-ing) أو (P.P) للمجهول:<br>
+          The girl <code>standing</code> there is my sister. (who is standing)<br>
+          The book <code>written</code> by Ali is great. (which was written)
+        </div>
+        <div class="rule-box" style="margin-top:8px;">
+          <span class="rule-label">TRICK 2 – استخدام What</span>
+          <code>What</code> = بتيجي بمعنى "الشيء الذي" ومش محتاج اسم قبلها:<br>
+          <code>I don't understand **what** you mean.</code>
+        </div>
+        <div class="grammar-row">
+          <span class="grammar-row-text">The hero whose sword was magical defeated the monster.</span>
+          <button class="inline-copy" onclick="copyText(this,'The hero whose sword was magical defeated the monster.')">COPY</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINAL EXAM -->
+  <div class="quiz-box" style="border-color:rgba(255,229,0,0.3);margin-top:30px;">
+    <div class="quiz-title" style="color:var(--neon-yellow);">// 🏆 FINAL EXAM · ALL UNITS (15 QUESTIONS)</div>
+    <div id="qfinal"></div>
+    <button class="btn-check" style="border-color:var(--neon-yellow);color:var(--neon-yellow);" onclick="checkQ('qfinal','fbfinal',QFINAL)">SUBMIT FINAL EXAM</button>
+    <div id="fbfinal" class="quiz-feedback"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="neon-line"></div>
+  <p class="footer-title">『 ÄḶ.ḊЁḶṚ 』 & 『 Ḷ.Ö.Ṛ.Ḋ 』</p>
+  <p style="color:var(--text-muted);font-size:13px;font-family:'Share Tech Mono',monospace;margin-top:6px;">ENGLISH MASTERY · THANAWEYA AMMA 2026</p>
+  <div class="footer-links">
+    <a href="https://wa.me/+201557326736?text=ازيك+يا+『 ÄḶ.ḊЁḶṚ 』+كونت+عايز/ه+حاجه+عن+التطبيق" target="_blank" class="footer-link">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』وٌتٌسِآبً  📨</a>
+    <a href="https://t.me/al_delr_2" target="_blank" class="footer-link">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』 تٌيَلَيَجّرآمً 📩</a>
+    <a href="https://wa.me/+201221143060?text=ازيك+يا+『 Ḷ.Ö.Ṛ.Ḋ 』+كونت+عايز/ه+حاجه+عن+التطبيق+او+الويب+سايد+بتاع+المواد" target="_blank" class="footer-link">تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』وٌتٌسِآبً 📨</a>
+    <a href="https://t.me/hkrroy" target="_blank" class="footer-link">
+      تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』تٌيَلَيَجّرآمً  📩
+    </a>
+  </div>
+  <p style="color:var(--text-muted);font-size:12px;margin-top:24px;font-family:'Share Tech Mono',monospace;">
+    بالتوفيق للجميع ♡ · Good luck to everyone ✨<br>
+    © 2026 ALL RIGHTS RESERVED
+  </p>
+</footer>
+
+<script>
+// ══════════════ PROGRESS BAR ══════════════
+window.addEventListener('scroll',()=>{
+  const s=document.documentElement.scrollTop;
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('progressBar').style.width=(s/h*100)+'%';
+});
+
+// ══════════════ ACCORDION ══════════════
+function toggleAcc(header){
+  const body=header.nextElementSibling;
+  const icon=header.querySelector('.acc-icon');
+  body.classList.toggle('open');
+  icon.classList.toggle('open');
+}
+
+// ══════════════ COPY ══════════════
+function copyText(btn,text){
+  navigator.clipboard.writeText(text).then(()=>{
+    const orig=btn.textContent;
+    btn.textContent='✓ COPIED';
+    btn.classList.add('copied');
+    setTimeout(()=>{btn.textContent=orig;btn.classList.remove('copied');},2000);
+  });
+}
+
+// ══════════════ SEARCH ══════════════
+function doSearch(){
+  const term=document.getElementById('searchInput').value.trim();
+  document.querySelectorAll('mark.hl').forEach(el=>{
+    const p=el.parentNode;p.replaceChild(document.createTextNode(el.textContent),el);p.normalize();
+  });
+  if(!term)return;
+  const walker=document.createTreeWalker(document.querySelector('.main'),NodeFilter.SHOW_TEXT,null);
+  const nodes=[];let n;while(n=walker.nextNode())nodes.push(n);
+  let first=null;
+  nodes.forEach(node=>{
+    if(node.parentElement.tagName==='SCRIPT')return;
+    const regex=new RegExp(`(${term})`,'gi');
+    if(regex.test(node.textContent)){
+      const span=document.createElement('span');
+      span.innerHTML=node.textContent.replace(regex,`<mark class="hl">$1</mark>`);
+      node.parentNode.replaceChild(span,node);
+      if(!first)first=span;
+    }
+  });
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.getElementById('searchInput').addEventListener('keypress',e=>{if(e.key==='Enter')doSearch();});
+
+// ══════════════ QUIZ ENGINE ══════════════
+function buildQuiz(id,qs){
+  const c=document.getElementById(id);if(!c)return;
+  let h='';
+  qs.forEach((q,i)=>{
+    h+=`<div class="quiz-q">${i+1}. ${q.q}</div><div class="quiz-opts">`;
+    q.opts.forEach((o,j)=>h+=`<label><input type="radio" name="${id}_${i}" value="${j}"> ${o}</label>`);
+    h+='</div>';
+  });
+  c.innerHTML=h;
+}
+function checkQ(id,fbId,qs){
+  let score=0;
+  qs.forEach((q,i)=>{
+    const sel=document.querySelector(`input[name="${id}_${i}"]:checked`);
+    if(sel&&parseInt(sel.value)===q.ans)score++;
+  });
+  const fb=document.getElementById(fbId);if(!fb)return;
+  const pct=Math.round(score/qs.length*100);
+  let emoji='📖',msg='راجع الوحدة مرة تانية.';
+  if(pct===100){emoji='🏆';msg='PERFECT SCORE! استعداد تام!';}
+  else if(pct>=70){emoji='👍';msg='أداء جيد جداً – استمر!';}
+  else if(pct>=50){emoji='📚';msg='مقبول – ركز على النقاط الضعيفة.';}
+  fb.innerHTML=`<span style="font-family:'Share Tech Mono',monospace;">${emoji} SCORE: ${score}/${qs.length} (${pct}%) · ${msg}</span>`;
+}
+
+// ══════════════ QUESTIONS DATA ══════════════
+const Q1=[
+  {q:'Which newspaper type publishes sensational stories in a small format?',opts:['Broadsheet','Tabloid','Magazine','Broadside'],ans:1},
+  {q:'She _______ (investigate) the story when her editor called.',opts:['investigated','was investigating','has investigated','had investigated'],ans:1},
+  {q:'What is "Bias by Omission"?',opts:['Placing news in a prominent location','Hiding information to change your view','Using emotional language','Publishing only one side'],ans:1},
+  {q:'Choose the correct passive: The article _______ by a senior reporter.',opts:['was written','written','has written','write'],ans:0},
+];
+const Q2=[
+  {q:'She has _______ many obstacles in her career.',opts:['overcome','overcame','overcoming','to overcome'],ans:0},
+  {q:'I _______ (not see) her since she traveled abroad.',opts:['haven\'t seen','didn\'t see','hadn\'t seen','don\'t see'],ans:0},
+  {q:'Which word describes unfair negative ideas about a group?',opts:['Determination','Stereotype','Prejudice','Contribution'],ans:2},
+  {q:'"Significantly" is a/an _______ .',opts:['noun','verb','adjective','adverb'],ans:3},
+];
+const Q3=[
+  {q:'By 2035, scientists _______ a cure for the disease.',opts:['will find','will have found','will be finding','found'],ans:1},
+  {q:'Look at those dark clouds! It _______ rain.',opts:['will','is going to','would','might'],ans:1},
+  {q:'A person who studies stars and planets is an _______ .',opts:['Astronaut','Astronomist','Astronomer','Astronomy'],ans:2},
+  {q:'"Innovation" is the _______ form of "innovate".',opts:['verb','adjective','noun','adverb'],ans:2},
+];
+const Q4=[
+  {q:'You _______ ignore your mental health – it matters!',opts:['mustn\'t','needn\'t','don\'t have to','couldn\'t'],ans:0},
+  {q:'She _______ sleep more – she looks exhausted. (advice)',opts:['must','should','had to','would'],ans:1},
+  {q:'I _______ (work) so hard last year – I burned out.',opts:['shouldn\'t have worked','mustn\'t have worked','didn\'t have to work','needn\'t have worked'],ans:0},
+  {q:'"Procrastination" means:',opts:['Working non-stop','Delaying tasks unnecessarily','Feeling motivated','Managing time well'],ans:1},
+];
+const Q5=[
+  {q:'I enjoy _______ from home. (work)',opts:['to work','working','worked','work'],ans:1},
+  {q:'She decided _______ a freelance career. (pursue)',opts:['pursuing','pursue','to pursue','pursued'],ans:2},
+  {q:'"Stop doing" means:',opts:['To stop in order to do something','To completely give up a habit','To remember to do something','To regret doing something'],ans:1},
+  {q:'"Look forward to" is followed by:',opts:['infinitive (to+verb)','v-ing','past participle','bare infinitive'],ans:1},
+];
+const Q6=[
+  {q:'I _______ my car _______ last week. (fix – passive causative)',opts:['had / fix','got / fix','had / fixed','made / fixed'],ans:2},
+  {q:'"Productivity" is related to:',opts:['how fast you move','how much useful work you do in a time','how healthy you are','how creative you think'],ans:1},
+  {q:'She got the report _______ before the meeting.',opts:['review','reviewing','reviewed','to review'],ans:2},
+  {q:'"Efficiency" means:',opts:['Working for long hours','Doing tasks with less waste of time/energy','Managing a team well','Producing many ideas'],ans:1},
+];
+const Q7=[
+  {q:'No sooner _______ she arrived _______ the ceremony began.',opts:['had / than','has / when','did / than','was / when'],ans:0},
+  {q:'She _______ many obstacles before becoming famous. (overcome)',opts:['overcame','had overcome','has overcome','overcome'],ans:1},
+  {q:'"Against all odds" means:',opts:['With full support','Despite all difficulties','According to expectations','In a planned way'],ans:1},
+  {q:'"Inspire" → _______ (noun form)',opts:['Inspirational','Inspired','Inspiration','Inspiring'],ans:2},
+];
+const Q8=[
+  {q:'After the station _______ (build), thousands used it daily.',opts:['had been built','was built','has been built','built'],ans:0},
+  {q:'The road _______ (repair) before the president\'s visit.',opts:['was repaired','had been repaired','has repaired','repaired'],ans:1},
+  {q:'"Renewable energy" refers to:',opts:['Energy that never runs out naturally like solar and wind','Energy stored in batteries','Nuclear power','Energy from fossil fuels'],ans:0},
+  {q:'An "interchange station" is a place where:',opts:['Trains are manufactured','Passengers switch between different transport lines','Cargo is stored','Tickets are sold only'],ans:1},
+];
+const Q9=[
+  {q:'When I was a child, I _______ play in the street every evening.',opts:['used to','would','was used to','got used to'],ans:1},
+  {q:'She _______ waking up early – it\'s her routine now.',opts:['used to','would','is used to','was used to'],ans:2},
+  {q:'"Folklore" is best described as:',opts:['Scientific research','Traditional stories and customs of a community','Government policies','Modern literature'],ans:1},
+  {q:'Which sentence is WRONG?',opts:['I would play football as a child.','I used to love music.','I would love music as a child.','I would visit my grandparents.'],ans:2},
+];
+const Q10=[
+  {q:'She told me that she _______ the tomb the day before.',opts:['discovered','had discovered','has discovered','discovers'],ans:1},
+  {q:'"Now" in direct speech becomes _______ in reported speech.',opts:['here','that day','then','this'],ans:2},
+  {q:'He asked me where _______ .',opts:['was I living','I was living','I am living','do I live'],ans:1},
+  {q:'An "artifact" is:',opts:['A type of ancient writing','An object made and used by ancient people','A method of excavation','A type of tomb'],ans:1},
+];
+const Q11=[
+  {q:'A _______ hotel has five stars. (five star)',opts:['five-stars','five star','five-star','fivestar'],ans:2},
+  {q:'The doctor is well _______ in Egypt. (no hyphen after noun)',opts:['known-well','well-known','known','well known'],ans:3},
+  {q:'"Resilience" means:',opts:['The ability to bounce back after failure','Being productive all the time','Having good time management','Being creative'],ans:0},
+  {q:'In SMART goals, "M" stands for:',opts:['Motivated','Measurable','Manageable','Modern'],ans:1},
+];
+const Q12=[
+  {q:'The hero _______ the dragon was rewarded by the king.',opts:['who defeated','which defeated','whose defeated','whom defeated'],ans:0},
+  {q:'The village _______ she was born is now famous.',opts:['which','that','where','when'],ans:2},
+  {q:'The book _______ by the ancient priest was priceless.',opts:['who written','written','writing','that written'],ans:1},
+  {q:'"A legend" is:',opts:['A completely fictional story','A story with a strong moral lesson only','A story possibly based on a real historical person','A story about animals with morals'],ans:2},
+];
+const QFINAL=[
+  {q:'She _______ (investigate) the story when he arrived.',opts:['investigated','was investigating','has investigated','investigates'],ans:1},
+  {q:'I _______ (not see) her since she left.',opts:['haven\'t seen','didn\'t see','hadn\'t seen','don\'t see'],ans:0},
+  {q:'By 2040, scientists _______ a cure for cancer.',opts:['will find','will have found','are finding','found'],ans:1},
+  {q:'You _______ ignore your health! (prohibition)',opts:['needn\'t','don\'t have to','mustn\'t','shouldn\'t have'],ans:2},
+  {q:'I enjoy _______ (work) from home.',opts:['to work','worked','work','working'],ans:3},
+  {q:'I had my car _______ yesterday. (passive causative)',opts:['fix','fixing','to fix','fixed'],ans:3},
+  {q:'No sooner _______ she left _______ it started raining.',opts:['had / than','has / when','did / then','was / that'],ans:0},
+  {q:'After the bridge _______ (build), traffic improved.',opts:['was built','had been built','has been built','is built'],ans:1},
+  {q:'She _______ waking up early now – it\'s a habit.',opts:['used to','would','is used to','gets'],ans:2},
+  {q:'She asked me where _______ .',opts:['did I live','I lived','I live','was I living'],ans:1},
+  {q:'A "five-star hotel" – which is correct?',opts:['five-stars hotel','five star hotel','five-star hotel','fivestar hotel'],ans:2},
+  {q:'The knight _______ sword was magical won the battle.',opts:['who','which','whose','whom'],ans:2},
+  {q:'"Resilience" is:',opts:['Ability to recover from difficulties','Being very productive','Having ambition','Time management skill'],ans:0},
+  {q:'A "tabloid" is:',opts:['A serious large newspaper','A popular small-format newspaper with sensational stories','An online news platform','A scientific journal'],ans:1},
+  {q:'SMART goals: "A" stands for:',opts:['Amazing','Achievable','Advanced','Academic'],ans:1},
+];
+
+// Build all quizzes
+buildQuiz('q1c',Q1);buildQuiz('q2c',Q2);buildQuiz('q3c',Q3);buildQuiz('q4c',Q4);
+buildQuiz('q5c',Q5);buildQuiz('q6c',Q6);buildQuiz('q7c',Q7);buildQuiz('q8c',Q8);
+buildQuiz('q9c',Q9);buildQuiz('q10c',Q10);buildQuiz('q11c',Q11);buildQuiz('q12c',Q12);
+buildQuiz('qfinal',QFINAL);
+</script>
+</body>
+</html>
